@@ -10,12 +10,11 @@ The Hallow Key Mold returns and is repurposed.
 * Temple Key (1)
 * Mythril Anvil
 ### Crafted from:
-* Rotton Chunk (40)
-* Worm Tooth (15)
-* Cursed Flame (20)
-* Soul of Night (20)
-* Demonite Ore (100)
-* Shadow Scale (30)
+* Pixie Dust (40)
+* Unicorn Horn (3)
+* Crystal Shard (10)
+* Soul of Light (20)
+* Pearl Wood (100)
 * Mythril Anvil
 
 [Key Molds](https://terraria.wiki.gg/wiki/Legacy:Biome_Key_Molds) from vanilla Terraria
