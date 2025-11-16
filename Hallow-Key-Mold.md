@@ -20,4 +20,4 @@ The Hallow Key Mold returns and is repurposed.
 
 [Key Molds](https://terraria.wiki.gg/wiki/Legacy:Biome_Key_Molds) from vanilla Terraria
 
-<img width="36" height="42" alt="CorruptKeyMold" src="https://github.com/user-attachments/assets/54b0b44d-7b2c-43f5-b9ce-82086297e85f" />
+<img width="28" height="40" alt="HallowKeyMold" src="https://github.com/user-attachments/assets/326fde5a-09cd-4ede-ad65-227db7261a5e" />
