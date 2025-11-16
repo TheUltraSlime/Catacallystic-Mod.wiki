@@ -10,12 +10,14 @@ The Jungle Key Mold returns and is repurposed.
 * Temple Key (1)
 * Mythril Anvil
 ### Crafted from:
-* Rotton Chunk (40)
-* Worm Tooth (15)
-* Cursed Flame (20)
-* Soul of Night (20)
-* Demonite Ore (100)
-* Shadow Scale (30)
+* Rich Mahogany (100)
+* Bamboo Block (20)
+* Turtle Shell (1)
+* Stinger (5)
+* Vine (1)
+* Jungle Spores (8)
+* Chlorophyte Ore (20)
+* Butterfly Dust (1)
 * Mythril Anvil
 
 [Key Molds](https://terraria.wiki.gg/wiki/Legacy:Biome_Key_Molds) from vanilla Terraria
