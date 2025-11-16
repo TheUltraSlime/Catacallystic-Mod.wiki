@@ -6,9 +6,13 @@ There is no implemented way to spawn One without hacks
 
 ## Behavior
 One will fly in a fixed distance away from the player and periodically shoot lasers which do 80/**160**/**_240_**. One will move faster the farther the player is from her. One cannot be damaged or killed.
+At the start of the fight, One will summon one of four mini bosses. When they are defeat she will summon another. When they are defeated she will summon the last two.
+
+## Summons
 
 ## Gallery
 ![sprite-animation2](https://github.com/user-attachments/assets/f44f972c-f37b-48f2-acb5-ad54b0aaf351)
+![sprite-animation(6)](https://github.com/user-attachments/assets/900e1950-a008-4485-bbe4-d1b91d59b712)
 ![sprite-animation1](https://github.com/user-attachments/assets/4f04c884-1ee2-4544-ad1a-dedf474cb663)
 ![sprite-animation111](https://github.com/user-attachments/assets/ca56859c-968c-4cac-97c3-99e73e8eed5f)
 ![sprite-animation(1)](https://github.com/user-attachments/assets/d0bd0ce5-91e4-4495-a910-f056a7af9ce4)
