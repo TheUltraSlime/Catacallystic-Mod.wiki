@@ -1,6 +1,13 @@
 # One
 One is a Post-Moonlord boss and is currently the "final" boss of Catallystic.
 
+## Spawn
+There is no implemented way to spawn One without hacks
+
+## Behavior
+One will fly in a fixed distance away from the player and periodically shoot lasers which do 80/<span style="color: red;">This text might not appear red in GitHub Markdown!</span>
+. One will move faster the farther the player is from her. One cannot be damaged or killed.
+
 ## Gallery
 ![sprite-animation2](https://github.com/user-attachments/assets/f44f972c-f37b-48f2-acb5-ad54b0aaf351)
 ![sprite-animation1](https://github.com/user-attachments/assets/4f04c884-1ee2-4544-ad1a-dedf474cb663)
