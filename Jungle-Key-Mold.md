@@ -20,4 +20,4 @@ The Jungle Key Mold returns and is repurposed.
 
 [Key Molds](https://terraria.wiki.gg/wiki/Legacy:Biome_Key_Molds) from vanilla Terraria
 
-<img width="36" height="42" alt="CorruptKeyMold" src="https://github.com/user-attachments/assets/54b0b44d-7b2c-43f5-b9ce-82086297e85f" />
+<img width="36" height="42" alt="JungleKeyMold" src="https://github.com/user-attachments/assets/9220e8a1-dc4a-48ad-a129-d6eb7dea7ecf" />
