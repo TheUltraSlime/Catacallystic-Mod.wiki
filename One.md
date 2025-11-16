@@ -35,4 +35,5 @@ Titan Facsimile
 
 Phobos Facsimile
 ![sprite-animation](https://github.com/user-attachments/assets/6956ee1a-e961-4ebc-9d29-a8983fcd129c)
-
+## Trivia
+* One is a character who originates from BFDI
