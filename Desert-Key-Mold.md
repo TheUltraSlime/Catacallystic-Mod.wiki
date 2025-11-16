@@ -20,4 +20,4 @@ The Desert Key Mold is a key mold but unlike the others, this one didn't exist.
 
 [Key Molds](https://terraria.wiki.gg/wiki/Legacy:Biome_Key_Molds) from vanilla Terraria
 
-<img width="36" height="42" alt="CorruptKeyMold" src="https://github.com/user-attachments/assets/54b0b44d-7b2c-43f5-b9ce-82086297e85f" />
+<img width="28" height="40" alt="DesertKeyMold" src="https://github.com/user-attachments/assets/09a0955c-4d19-4614-94fd-2bdb266aebe8" />
