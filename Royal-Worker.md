@@ -64,13 +64,13 @@ KB Res: 50%
 * "Is this a joke?! the Snow/Corruption/Crimson/Dungeon is way more of an eyesore then you! Why is it even so cold here?"
 
 **Dislike NPC**
-* "That annoying <Name of Angler> the Angler is even more annoying then those brats and that pink meatball! I'm surprised they can even read a coloring book."
+* "That annoying (Name of Angler) the Angler is even more annoying then those brats and that pink meatball! I'm surprised they can even read a coloring book."
 
 **Hate Biome**
-* "That buffoon <Name of Goblin Tinkerer> the Goblin Tinkerer is a greedy, no good, brainless shmuck! That four eyed freak doesn't know anything about mechanism, get me as far away as possible."
+* "That buffoon (Name of Goblin Tinkerer) the Goblin Tinkerer is a greedy, no good, brainless shmuck! That four eyed freak doesn't know anything about mechanism, get me as far away as possible."
 
 **Like Princess**
-* "Y'know, despite claiming themselves as ruler and having a tactless dress, <Name of Princess> the Princess is much better then my former boss, she actually cares."
+* "Y'know, despite claiming themselves as ruler and having a tactless dress, (Name of Princess) the Princess is much better then my former boss, she actually cares."
 
 **Princess' Dialogue**
 * "That Escargoon the Royal Worker fellow may be quite a mouthy one, but he is really smart and the world he came from is really interesting."
