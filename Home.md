@@ -1,8 +1,8 @@
-## Welcome to the Catacallystic Mod wiki!
+# Welcome to the Catacallystic Mod wiki!
 A reference for everything in the Catacallystic Mod!
 
-Start here:
-* **Enemies**
+## Start here:
+* [text](url)
 * **Bosses**
 * **Items**
 * **Biomes**
