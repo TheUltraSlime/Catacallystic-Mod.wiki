@@ -12,6 +12,7 @@ At the start of the fight, One will summon one of four mini bosses. When they ar
 One is not the main threat and will summon four mini bosses while supporing them
 ### Onemalgamation
 HP: 150,000 DMG: 105/**210**/**_315_**
+
 The Onemalgamation is a grotesque beast with many eyes and mouths. He will fly towards you at a fast speed and  Blood Shards which do 60/**120**/_**180**_ damage every 1.833 seconds. Every 7 second, the Onemalgamation will position in a corner near the player and charge at a high speed.
 ## Gallery
 One
