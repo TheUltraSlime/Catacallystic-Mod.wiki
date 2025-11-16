@@ -36,6 +36,7 @@ Items are things the player can collect and use. They come in many variants and 
 * Aethereal Dirt
 * Accurate Dedede Painting
 * Glorious Escargoon Painting
+* Music Box (Stone Cold)
 ## Tools
 * Bubble Breather
 * Granaxe
