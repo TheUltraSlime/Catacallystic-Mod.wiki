@@ -77,3 +77,8 @@ KB Res: 50%
 
 **Neutral**
 * "I could be better, but also worse."
+
+## Trivia
+* The Bestiary Entry for the Royal Worker: "A snail who got transported to this world. Quite sardonic and sarcastic."
+* When Escargoon is defeated, under his slain message it says in red: "Escargoon the Royal Worker has left, the above message lies!"
+* Royal Worker is based of Escargoon For Kirby: Right Back at Ya!
