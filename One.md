@@ -13,7 +13,7 @@ One is not the main threat and will summon four mini bosses while supporing them
 ### Onemalgamation
 HP: 150,000/**300,000**/_**382,500**_ DMG: 105/**210**/**_315_**
 
-The Onemalgamation is a grotesque beast with many eyes and mouths. He will fly towards the player at a fast speed, faster then the Celestial Starboard's hover. He shoots 3 Blood Shards which do 60/**120**/_**180**_ damage every 1.833 seconds. Every 7 second, the Onemalgamation will position in a corner near the player and charge at a high speed.
+The Onemalgamation is a grotesque beast with many eyes and mouths. He will fly towards the player at a fast speed, faster then the Celestial Starboard's hover. He shoots 3 Blood Shards which do 60/**120**/_**180**_ damage every 1.833 seconds. Every 7 second, the Onemalgamation will position in a corner near the player and charge at a high speed. Contact damage inflicts the player with Concussion for 3 seconds. He is immune to confused
 ## Gallery
 One
 ![sprite-animation2](https://github.com/user-attachments/assets/f44f972c-f37b-48f2-acb5-ad54b0aaf351)
