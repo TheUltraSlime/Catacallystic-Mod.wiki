@@ -20,4 +20,4 @@ The Snow Key Mold returns and is repurposed.
 
 [Key Molds](https://terraria.wiki.gg/wiki/Legacy:Biome_Key_Molds) from vanilla Terraria
 
-<img width="36" height="42" alt="CorruptKeyMold" src="https://github.com/user-attachments/assets/54b0b44d-7b2c-43f5-b9ce-82086297e85f" />
+<img width="30" height="36" alt="SnowKeyMold" src="https://github.com/user-attachments/assets/a74b8b80-dba5-4bb6-8bb8-89d014245c40" />
