@@ -15,3 +15,38 @@ Items are things the player can collect and use. They come in many variants and 
 * Ranger Book
 * Star Shield
 * Warrior's Kit
+## Armor
+* Holy Mage set
+* Hunter set
+* Spelunker set
+## Buff items
+* Flask of Scorching Flames
+* Happy Hour Juice
+* Mr. Wabuski's Scotch Whisky
+* Shimmer Amnesty Potion
+## Materials
+* Aethereal Bass
+* Corrupt Key Mold
+* Crimson Key Mold
+* Desert Key Mold
+* Hallow Key Mold
+* Jungle Key Mold
+* Snow Key Mold
+## Placeables
+* Aethereal Dirt
+* Accurate Dedede Painting
+* Glorious Escargoon Painting
+## Tools
+* Bubble Breather
+* Granaxe
+* Granite Pickaxe
+## Weapons
+### Melee
+* Celestial Slap Hand
+* Royal Brush
+* The Divider
+### Ranged
+* Buzzsaw Shooter
+* Luminite Buzzsaw Shooter
+* Real Gun
+### Magic
