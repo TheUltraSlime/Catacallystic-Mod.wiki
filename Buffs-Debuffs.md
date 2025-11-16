@@ -42,6 +42,12 @@ Tooltip: "Immunity to Shimmering."
 * **Wabuski's Whisky**
 <img width="32" height="32" alt="WabuskiWhisky" src="https://github.com/user-attachments/assets/7c37775b-71fc-4a1c-b32f-3fa38015dedb" />
 
+From: Mr. Wabuski's Scotch Whisky
+
+Effect: Grants 5% increased damage, 2% decreased mana cost, and 5% decreased damage
+
+Tooltip: "+5% damage, -2% Mana cost, -5% defense"
+
 * **Weapon Imbue: Scorching**
 <img width="32" height="32" alt="ScorchingImbue" src="https://github.com/user-attachments/assets/f1df85c0-3fca-4357-bc40-89de6b46795f" />
 
