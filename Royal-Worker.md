@@ -10,7 +10,7 @@ Defense: 15
 KB Res: 50%
 
 ## Items Sold
-* Royal Brush
+* [Royal Brush](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Royal-Brush)
 * [Amethyst](https://terraria.wiki.gg/wiki/Amethyst)
 * [Topaz](https://terraria.wiki.gg/wiki/Topaz)
 * [Sapphire](https://terraria.wiki.gg/wiki/Sapphire)
