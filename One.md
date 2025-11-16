@@ -2,5 +2,9 @@
 One is a Post-Moonlord boss and is currently the "final" boss of Catallystic.
 
 ## Gallery
-
 ![sprite-animation2](https://github.com/user-attachments/assets/f44f972c-f37b-48f2-acb5-ad54b0aaf351)
+![sprite-animation1](https://github.com/user-attachments/assets/4f04c884-1ee2-4544-ad1a-dedf474cb663)
+![sprite-animation111](https://github.com/user-attachments/assets/ca56859c-968c-4cac-97c3-99e73e8eed5f)
+![sprite-animation(1)](https://github.com/user-attachments/assets/d0bd0ce5-91e4-4495-a910-f056a7af9ce4)
+![sprite-animation(2)](https://github.com/user-attachments/assets/fc24eb54-bc6e-4bbd-be9e-d0e9424a1de2)
+![sprite-animation](https://github.com/user-attachments/assets/6956ee1a-e961-4ebc-9d29-a8983fcd129c)
