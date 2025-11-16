@@ -19,9 +19,9 @@ Onemalgamation
 ![sprite-animation1](https://github.com/user-attachments/assets/4f04c884-1ee2-4544-ad1a-dedf474cb663)
 Moon Facsimile
 ![sprite-animation111](https://github.com/user-attachments/assets/ca56859c-968c-4cac-97c3-99e73e8eed5f)
-Phobos Facsimile
-![sprite-animation(1)](https://github.com/user-attachments/assets/d0bd0ce5-91e4-4495-a910-f056a7af9ce4)
 Europa Facsimile
-![sprite-animation(2)](https://github.com/user-attachments/assets/fc24eb54-bc6e-4bbd-be9e-d0e9424a1de2)
+![sprite-animation(1)](https://github.com/user-attachments/assets/d0bd0ce5-91e4-4495-a910-f056a7af9ce4)
 Titan Facsimile
+![sprite-animation(2)](https://github.com/user-attachments/assets/fc24eb54-bc6e-4bbd-be9e-d0e9424a1de2)
+Phobos Facsimile
 ![sprite-animation](https://github.com/user-attachments/assets/6956ee1a-e961-4ebc-9d29-a8983fcd129c)
