@@ -29,7 +29,7 @@ Items are things the player can collect and use. They come in many variants and 
 * [Corrupt Key Mold](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Corrupt-Key-Mold)
 * [Crimson Key Mold](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Crimson-Key-Mold)
 * [Desert Key Mold](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Desert-Key-Mold)
-* Hallow Key Mold
+* [Hallow Key Mold](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Hallow-Key-Mold)
 * Jungle Key Mold
 * Snow Key Mold
 ## Placeables
