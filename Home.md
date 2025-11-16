@@ -6,4 +6,4 @@ A reference for everything in the Catacallystic Mod! This mod is not published y
 * [NPCs](https://github.com/TheUltraSlime/CatacallysticMod/wiki/NPCs)
 * [Bosses (Spoiler warning)](https://github.com/TheUltraSlime/CatacallysticMod/wiki/Bosses)
 * [Items](https://github.com/TheUltraSlime/CatacallysticMod/wiki/Items)
-* **Biomes**
+* [Biomes](https://github.com/TheUltraSlime/CatacallysticMod/wiki/Biomes)
