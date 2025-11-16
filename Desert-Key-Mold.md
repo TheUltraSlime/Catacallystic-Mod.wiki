@@ -10,12 +10,12 @@ The Desert Key Mold is a key mold but unlike the others, this one didn't exist.
 * Temple Key (1)
 * Mythril Anvil
 ### Crafted from:
-* Rotton Chunk (40)
-* Worm Tooth (15)
-* Cursed Flame (20)
-* Soul of Night (20)
-* Demonite Ore (100)
-* Shadow Scale (30)
+* Antlion Mandible (15)
+* Desert Fossil (100)
+* Fossil Ore (10)
+* Cactus (15)
+* Desert Spirit Lamp (1)
+* Forbidden Fragement (2)
 * Mythril Anvil
 
 [Key Molds](https://terraria.wiki.gg/wiki/Legacy:Biome_Key_Molds) from vanilla Terraria
