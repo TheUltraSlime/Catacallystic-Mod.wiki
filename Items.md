@@ -49,4 +49,12 @@ Items are things the player can collect and use. They come in many variants and 
 * Buzzsaw Shooter
 * Luminite Buzzsaw Shooter
 * Real Gun
+* Equalizer
 ### Magic
+* Beam Slasher
+* Explosion Staff
+* Surge Blaster
+* TPOT
+### Summoner
+* Staff to the Power of Four X
+* Web Whip
