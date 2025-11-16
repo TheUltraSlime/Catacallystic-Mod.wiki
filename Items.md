@@ -26,7 +26,7 @@ Items are things the player can collect and use. They come in many variants and 
 * Shimmer Amnesty Potion
 ## Materials
 * Aethereal Bass
-* Corrupt Key Mold
+* [Corrupt Key Mold](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Corrupt-Key-Mold)
 * Crimson Key Mold
 * Desert Key Mold
 * Hallow Key Mold
