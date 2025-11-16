@@ -10,12 +10,11 @@ The Snow Key Mold returns and is repurposed.
 * Temple Key (1)
 * Mythril Anvil
 ### Crafted from:
-* Rotton Chunk (40)
-* Worm Tooth (15)
-* Cursed Flame (20)
-* Soul of Night (20)
-* Demonite Ore (100)
-* Shadow Scale (30)
+* Snowball (300)
+* Ice Block (50)
+* Flinx Fur (5)
+* Frost Core (2)
+* Cyan Husk (2)
 * Mythril Anvil
 
 [Key Molds](https://terraria.wiki.gg/wiki/Legacy:Biome_Key_Molds) from vanilla Terraria
