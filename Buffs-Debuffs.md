@@ -29,7 +29,6 @@ Effect: +10% increased damage, -10% critical strike chance, -1 minion slot
 
 Tooltip: "+10% damage, -10% crit chance, -1 minion slot"
 
-Effect:
 * **Shimmer Amnesty**
 <img width="32" height="32" alt="ShimmerAmnesty" src="https://github.com/user-attachments/assets/3f994a30-e320-4d8d-b601-7c9a8e2ba9c3" />
 
@@ -175,4 +174,4 @@ From: Staff to the Power of Four X
 
 Effect: A generic buff to symbolize you have said minion summoned
 
-Tooltip: Four and X will protect you
+Tooltip: "Four and X will protect you"
