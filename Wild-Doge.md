@@ -7,6 +7,14 @@ DMG: 34,000/**68,000**/_**102,000**_
 
 Defense: 40
 
+## Loot/drops
+* Behemoth Slayer Charm (expert only)
+* Wild Doge Mask
+* Wild Doge Trophy
+* Super Healing Potion
+* Wild Doge Treasure Bag (expert only)
+* Wild Doge Relic (Master only)
+
 ## Behavior
 Wild Doge at first acts like a usual fighter Ai enemy, only a lot dumber. But if you get it to 95 (100 in gfb) percent HP, it will change to a dungeon guardian esque enemy. Wild Doge will fly at the closest player.
 
