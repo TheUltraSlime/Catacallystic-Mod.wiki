@@ -161,7 +161,7 @@ Tooltip: "The Rainbow's toxicity molded into gas somehow. Make a bubble breather
 * **Boss presence**
 <img width="32" height="32" alt="BossPresence" src="https://github.com/user-attachments/assets/0a01fa8c-9410-4f47-bd32-4b4476409ff9" />
 
-From: All bosses
+From: All [bosses](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Bosses)
 
 Effect: -99.99% spawn rates
 
