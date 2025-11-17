@@ -5,6 +5,8 @@ HP: 110,000/**220,000**/_**330,000**_
 
 DMG: 34,000/**68,000**/_**102,000**_
 
+Defense: 40
+
 ## Behavior
 Wild Doge at first acts like a usual fighter Ai enemy, only a lot dumber. But if you get it to 95 (100 in gfb) percent HP, it will change to a dungeon guardian esque enemy. Wild Doge will fly at the closest player.
 
