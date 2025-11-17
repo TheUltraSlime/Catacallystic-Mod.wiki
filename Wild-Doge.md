@@ -7,6 +7,8 @@ DMG: 33,000/**66,000**/_**99,000**_
 
 Defense: 40
 
+Wild Doge is summoned by using a Suspicious Looking Behemoth Stone anywhere
+
 ## Loot/drops
 * Behemoth Slayer Charm (expert only)
 * Wild Doge Mask
