@@ -92,3 +92,87 @@ From: Staff to the Power of Four X
 Effect: Increases melee speed by 10%
 
 Tooltip: "+10% Whip speed"
+
+## List of debuffs
+* **Concussion**
+<img width="32" height="32" alt="Concussion" src="https://github.com/user-attachments/assets/5c536076-ba5f-4f42-a2b1-2809b94e54fb" />
+
+From: Onemalgamation, Wild Horse (expert mode)
+
+Effect: Halves defense
+
+Tooltip: "Brain hurty... -50% defense."
+
+* **Impending Doom**
+<img width="32" height="32" alt="ImpendingDoom" src="https://github.com/user-attachments/assets/7caf6810-0f66-41cd-a84a-b3d373ad4b44" />
+
+From: Damocles
+
+Effect: one in three hundred chance every second for an insta-killing projectile. It's a 1 in 10 if a boss is active.
+
+Tooltip: "One in three hundred chance to die every second lmao."
+
+* **Looming Dread**
+<img width="32" height="32" alt="LoomingDread" src="https://github.com/user-attachments/assets/1371b54a-43a4-420c-80dc-d5afd46d70bc" />
+
+From: Damocles
+
+Effect: Gives Impending Doom when it expires.
+
+Tooltip: "Tick... Tock..."
+
+* **Mosquito Bite**
+<img width="32" height="32" alt="MosquitoBite" src="https://github.com/user-attachments/assets/5dd5c8cb-d4cf-4089-88df-7ed86d3b039a" />
+
+From: Space Mosquito
+
+Effect: disables life regen and deals 1 dps
+
+Tooltip: "Ohhh... It itches..."
+
+* **Rainbow Scald**
+<img width="32" height="32" alt="RainbowScald" src="https://github.com/user-attachments/assets/a36670df-b4bc-4a6e-8eee-39529bd7a57d" />
+
+From: (Spoiler)
+
+Effect: Deals 150 dps and -100% defense
+
+Tooltip: "Taste the rainbow."
+
+* **Scorching**
+<img width="32" height="32" alt="Scorching" src="https://github.com/user-attachments/assets/f072d76b-6c1a-4a79-9875-98ef84267897" />
+
+From: Angry Herbquet (gfb only), Imbued weapons with Flask of Scorching Flames
+
+Effect: Deals 20 dps (100 dps in gfb) to players and 100 dps to NPCs
+
+Tooltip: "Your skin is melting! I assure you this is not cold fire."
+
+* **Toxic Gas**
+<img width="32" height="32" alt="ToxicGas" src="https://github.com/user-attachments/assets/84d32b3f-caaa-44a8-8491-22d107a4ea42" />
+
+From: (Spoiler)
+
+Effect: 50 dps (900 dps in gfb)
+
+Tooltip: "The Rainbow's toxicity molded into gas somehow. Make a bubble breather."
+
+## Neutral
+* **Boss presence**
+<img width="32" height="32" alt="BossPresence" src="https://github.com/user-attachments/assets/0a01fa8c-9410-4f47-bd32-4b4476409ff9" />
+
+From: All bosses
+
+Effect: -99.99% spawn rates
+
+Tooltip: "Enemy spawns basically stopped."
+
+## Summon buffs
+* **Four and X**
+<img width="32" height="32" alt="FourandX" src="https://github.com/user-attachments/assets/c808b382-13fb-4292-8838-41884b4c3118" />
+
+From: Staff to the Power of Four X
+
+Effect: A generic buff to symbolize you have said minion summoned
+
+Tooltip: Four and X will protect you
