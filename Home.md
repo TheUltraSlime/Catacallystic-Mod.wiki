@@ -7,3 +7,4 @@ A reference for everything in the Catacallystic Mod! This mod is not published y
 * [Bosses (Spoiler warning)](https://github.com/TheUltraSlime/CatacallysticMod/wiki/Bosses)
 * [Items](https://github.com/TheUltraSlime/CatacallysticMod/wiki/Items)
 * [Biomes](https://github.com/TheUltraSlime/CatacallysticMod/wiki/Biomes)
+* [Buffs and Debuffs](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Buffs-Debuffs)
