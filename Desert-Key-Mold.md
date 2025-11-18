@@ -1,5 +1,5 @@
 # Desert Key Mold
-The Desert Key Mold is a key mold but unlike the others, this one didn't exist.
+The Desert Key Mold is a key mold but unlike the others, this one didn't exist in vanilla Terraria.
 ## Recipes
 ### Used in:
 **Desert Key**
