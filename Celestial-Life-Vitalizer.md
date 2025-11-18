@@ -1,2 +1,2 @@
 # Celestial Life Vitalizer
-The Celestial Life Vitalizer is the current only max HP upgrade in the Catacallystic mod
+The Celestial Life Vitalizer is the current only max HP upgrade in the Catacallystic mod. Upon consuming, your max HP will be increased by 25. This HP is not effected by the Lifeforce Potion.
