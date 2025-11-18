@@ -24,7 +24,7 @@ Items are things the player can collect and use. They come in many variants and 
 * Happy Hour Juice
 * Mr. Wabuski's Scotch Whisky
 * Shimmer Amnesty Potion
-* Celestial Life Vitalizer
+* [Celestial Life Vitalizer](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Celestial-Life-Vitalizer)
 * Celestial Mana Catalyst
 ## Materials
 * Aethereal Bass
