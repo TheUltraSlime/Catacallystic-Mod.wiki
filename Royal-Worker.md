@@ -21,7 +21,7 @@ KB Res: 50%
 * [Life Crystal](https://terraria.wiki.gg/wiki/Life_Crystal) (After Eye of Cthulhu has been defeated)
 * [Mana Crystal](https://terraria.wiki.gg/wiki/Mana_Crystal) (After Eye of Cthulhu has been defeated)
 * [Crystal Shard](https://terraria.wiki.gg/wiki/Crystal_Shard) (In Hardmode)
-* Glorious Escargoon Painting
+* [Glorious Escargoon Painting](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Glorious-Escargoon-Painting)
 * Accurate Dedede Painting
 ## Happines
 * Love: [Forest](https://terraria.wiki.gg/wiki/Forest)
