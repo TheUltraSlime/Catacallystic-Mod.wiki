@@ -10,7 +10,7 @@ KB: 6
 Power: 135%
 
 +1 tile range
-
+## Recipes
 ### Crafted from:
 * Palladium Bar (18)
 * Granite (30)
