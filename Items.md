@@ -41,7 +41,7 @@ Items are things the player can collect and use. They come in many variants and 
 * Music Box (Stone Cold)
 ## Tools
 * Bubble Breather
-* Granaxe
+* [Granaxe](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Granaxe)
 * [Granite Pickaxe](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Granite-Pickaxe)
 ## Weapons
 ### Melee
