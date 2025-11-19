@@ -1,2 +1,7 @@
 # Celestial Mana Catalyst
 The Celestial Mana Catalyst is a post-Moonlord permanent mana increase. It increases mana by 50 upon use.
+
+<img width="66" height="64" alt="CelestialManaCatalyst" src="https://github.com/user-attachments/assets/10ec0054-1326-4703-a206-b5f2b54b50fc" />
+
+## See also
+[Celestial Mana Catalyst](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Celestial-Mana-Catalyst), which increases max mana.
