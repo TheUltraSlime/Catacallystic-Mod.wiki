@@ -42,7 +42,7 @@ Items are things the player can collect and use. They come in many variants and 
 ## Tools
 * Bubble Breather
 * Granaxe
-* Granite Pickaxe
+* [Granite Pickaxe](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Granite-Pickaxe)
 ## Weapons
 ### Melee
 * Celestial Slap Hand
