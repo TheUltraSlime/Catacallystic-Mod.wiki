@@ -37,7 +37,7 @@ Items are things the player can collect and use. They come in many variants and 
 ## Placeables
 * Aethereal Dirt
 * Accurate Dedede Painting
-* Glorious Escargoon Painting
+* [Glorious Escargoon Painting](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Glorious-Escargoon-Painting)
 * Music Box (Stone Cold)
 ## Tools
 * Bubble Breather
