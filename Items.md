@@ -3,7 +3,7 @@ Items are things the player can collect and use. They come in many variants and 
 ## Accessories
 * Bag 'N' Necklace
 * Behemoth Slayer Charm
-* Blueprint Bag
+* [Blueprint Bag](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Blueprint-Bag)
 * Damocles
 * Giant Oxygen Bubble
 * Gravity Ankh Shield
