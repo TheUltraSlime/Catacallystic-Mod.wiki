@@ -1,5 +1,5 @@
 # Celestial Mana Catalyst
-The Celestial Mana Catalyst is a post-Moonlord permanent mana increase. It increases mana by 50 upon use. This is the only max mana upgrade in the Catacallystic mod
+The Celestial Mana Catalyst is a post-Moonlord permanent mana increase. It increases mana by 50 upon use. This is the only max mana upgrade in the Catacallystic mod.
 
 <img width="66" height="64" alt="CelestialManaCatalyst" src="https://github.com/user-attachments/assets/10ec0054-1326-4703-a206-b5f2b54b50fc" />
 
