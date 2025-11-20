@@ -47,7 +47,7 @@ Items are things the player can collect and use. They come in many variants and 
 ### Melee
 * Celestial Slap Hand
 * [Royal Brush](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Royal-Brush)
-* The Divider
+* [The Divider](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Divider)
 ### Ranged
 * Buzzsaw Shooter
 * Luminite Buzzsaw Shooter
