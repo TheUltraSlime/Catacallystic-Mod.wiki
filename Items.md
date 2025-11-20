@@ -27,7 +27,7 @@ Items are things the player can collect and use. They come in many variants and 
 * [Celestial Life Vitalizer](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Celestial-Life-Vitalizer)
 * [Celestial Mana Catalyst](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Celestial-Mana-Catalyst)
 ## Materials
-* Aethereal Bass
+* [Aethereal Bass](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Aethereal-Bass)
 * [Corrupt Key Mold](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Corrupt-Key-Mold)
 * [Crimson Key Mold](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Crimson-Key-Mold)
 * [Desert Key Mold](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Desert-Key-Mold)
