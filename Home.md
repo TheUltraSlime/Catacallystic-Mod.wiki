@@ -1,5 +1,5 @@
 # Welcome to the Catacallystic Mod wiki!
-A reference for everything in the Catacallystic Mod! This mod is not published yet so everything here is subject to change. Non linked things have not been created yet but are planned to be.
+A reference for everything in the Terraria Catacallystic Mod! This mod is not published yet so everything here is subject to change. Non linked things have not been created yet but are planned to be.
 
 ## Start here:
 * [Enemies](https://github.com/TheUltraSlime/CatacallysticMod/wiki/Enemies)
