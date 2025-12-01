@@ -1,5 +1,5 @@
 # Bag 'N' Necklace
-The Bag 'N' Necklace is a summoner accessory combination of the blueprint bag and the pigmy necklace. It provides the wearer with +1 minion slot and +1 sentry slot.
+The Bag 'N' Necklace is a summoner accessory combination of the [blueprint bag](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Blueprint-Bag) and the pigmy necklace. It provides the wearer with +1 minion slot and +1 sentry slot.
 ## Recipes
 ### Crafted from:
 * [Blueprint Bag](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Blueprint-Bag) (1)
