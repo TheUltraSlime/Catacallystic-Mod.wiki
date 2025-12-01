@@ -45,11 +45,13 @@ Items are things the player can collect and use. They come in many variants and 
 * [Granite Pickaxe](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Granite-Pickaxe)
 ## Weapons
 ### Melee
+* Solar Sword
 * Celestial Slap Hand
 * [Royal Brush](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Royal-Brush)
 * [The Divider](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Divider)
 ### Ranged
 * Buzzsaw Shooter
+* Quasar Qannon
 * Luminite Buzzsaw Shooter
 * Real Gun
 * Equalizer
@@ -57,6 +59,7 @@ Items are things the player can collect and use. They come in many variants and 
 * Beam Slasher
 * Explosion Staff
 * Surge Blaster
+* Nebula Fractal
 * TPOT
 ### Summoner
 * Staff to the Power of Four X
