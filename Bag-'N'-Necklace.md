@@ -1,2 +1,7 @@
 # Bag 'N' Necklace
 The Bag 'N' Necklace is a summoner accessory combination of the blueprint bag and the pigmy necklace. It provides the wearer with +1 minion slot and +1 sentry slot.
+## Recipes
+### Crafted from:
+* Blueprint Bag (1)
+* Pigmy Necklace (1)
+* Tinkerer's Workshop
