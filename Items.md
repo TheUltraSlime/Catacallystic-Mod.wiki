@@ -19,6 +19,7 @@ Items are things the player can collect and use. They come in many variants and 
 * Holy Mage set
 * Hunter set
 * Spelunker set
+* Boss masks
 ## Buff items
 * Flask of Scorching Flames
 * Happy Hour Juice
@@ -34,11 +35,17 @@ Items are things the player can collect and use. They come in many variants and 
 * [Hallow Key Mold](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Hallow-Key-Mold)
 * [Jungle Key Mold](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Jungle-Key-Mold)
 * [Snow Key Mold](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Snow-Key-Mold)
+## Consumables
+* Boss summons
+* Treasure Bags
 ## Placeables
 * Aethereal Dirt
+* Aethereal Grass Seeds
 * Accurate Dedede Painting
 * [Glorious Escargoon Painting](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Glorious-Escargoon-Painting)
 * Music Box (Stone Cold)
+* Trophies
+* Relics
 ## Tools
 * Bubble Breather
 * [Granaxe](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Granaxe)
