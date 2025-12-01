@@ -2,7 +2,7 @@
 The blueprint bag is a summoner accessory that is used to increase the player's max sentries by 1. It can be used to craft the Bag 'N' Necklace. It is sold from the Terrariologist.
 ## Recipes
 ### Used in:
-**Bag 'N' Necklace**
+**[Bag 'N' Necklace](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Bag-'N'-Necklace)**
 * Blueprint Bag (1)
 * Pigmy Necklace (1)
 * Tinkerer's Workshop
