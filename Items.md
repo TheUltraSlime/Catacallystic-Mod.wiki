@@ -1,7 +1,7 @@
 # Items
 Items are things the player can collect and use. They come in many variants and usabilities
 ## Accessories
-* Bag 'N' Necklace
+* [Bag 'N' Necklace](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Bag-'N'-Necklace)
 * Behemoth Slayer Charm
 * [Blueprint Bag](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Blueprint-Bag)
 * Damocles
