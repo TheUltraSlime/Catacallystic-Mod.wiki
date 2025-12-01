@@ -1,5 +1,5 @@
 # Blueprint Bag
-The blueprint bag is a summoner accessory that is used to increase the player's max sentries by 1. It can be used to craft the Bag 'N' Necklace. It is sold from the Terrariologist.
+The blueprint bag is a summoner accessory that is used to increase the player's max sentries by 1. It can be used to craft the [Bag 'N' Necklace](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Bag-'N'-Necklace). It is sold from the Terrariologist.
 ## Recipes
 ### Used in:
 **[Bag 'N' Necklace](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Bag-'N'-Necklace)**
