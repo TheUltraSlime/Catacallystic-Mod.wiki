@@ -8,7 +8,7 @@ Items are things the player can collect and use. They come in many variants and 
 * Giant Oxygen Bubble
 * Gravity Ankh Shield
 * [Gravity Module](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Gravity-Module)
-* Gravity Shield
+* [Gravity Shield](https://github.com/TheUltraSlime/Catacallystic-Mod/wiki/Gravity-Shield)
 * Huge Mana Crystal
 * Palladium Shield
 * Pocket Mini Rainbow
