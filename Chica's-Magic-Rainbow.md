@@ -37,3 +37,12 @@ After CMR lands, a countdown displayed above her will begin counting down. It st
 * Lasers are shot 50% more frequently
 ## In Get Fixed Boi
 * Mini rainbows are 500% larger
+## Gallery
+<img width="378" height="232" alt="ChicasMagicRainbow" src="https://github.com/user-attachments/assets/ed99e142-0fce-4f91-91b7-ef2b59eb505c" />
+CMR
+<img width="52" height="54" alt="Eye" src="https://github.com/user-attachments/assets/ea92725a-3fa2-43de-b7cc-39d91854a699" />
+Eye
+<img width="64" height="20" alt="RainbowLaser" src="https://github.com/user-attachments/assets/c7182f36-9823-483a-a15a-e7ae8644d398" />
+Laser
+<img width="36" height="14" alt="RainbowDeathRay" src="https://github.com/user-attachments/assets/5201cf85-07ee-4e56-80b3-18f7cc77edae" />
+Death ray
